@@ -20,7 +20,7 @@ This Editorial Process Document outlines the process that is followed by the Edi
   <div class="card-body">
     <ul>
       <li>Paul Walk, <a href="https://www.antleaf.com">Antleaf</a></li>
-      <li>Martin Klein, <a href="https://www.lanl.gov">Los Alamos National Laboratory</a></li>
+      <li>Martin Klein, <a href="https://www.pnnl.gov/">Pacific Northwest National Laboratory</a></li>
       <li>Herbert Van de Sompel, <a href="https://dans.knaw.nl/en/">DANS</a></li>
       <li>Patrick Hochstenbach, <a href="https://www.ugent.be/en">Ghent University</a></li>
     </ul>
