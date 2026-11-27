@@ -1,4 +1,4 @@
-#baseURL: "https://coar-notify.net"
+baseURL: "https://coar-notify.net"
 buildDrafts: false
 params:
   showDebugInfo: false

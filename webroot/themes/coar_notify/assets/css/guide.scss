@@ -1,7 +1,7 @@
-@import 'variables';
+@use 'variables' as theme;
 
 div#guide-sidebar {
-  background-color: $panel-background-colour;
+  background-color: theme.$panel-background-colour;
   border: 1px solid #cdcdcd;
   padding: 5px;
 }
@@ -12,7 +12,7 @@ div#guide-sidebar ul {
 }
 
 div.on-this-page {
-  background-color: $panel-background-colour;
+  background-color: theme.$panel-background-colour;
   border: 1px solid #cdcdcd;
   padding: 10px;
   font-size: 0.8em;
@@ -24,7 +24,7 @@ div.on-this-page {
 
 div.on-this-page a,div#guide-sidebar a {
   text-decoration: none;
-  color: $link-colour;
+  color: theme.$link-colour;
   font-size: 0.85em;
   font-weight: bold;
 }

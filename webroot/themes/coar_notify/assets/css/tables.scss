@@ -1,4 +1,4 @@
-@import 'variables';
+@use 'variables' as theme;
 
 thead tr {
     //background-color: $panel-and-table-header-colour;
@@ -9,15 +9,15 @@ caption {
     text-align: center;
     padding-bottom: 3px;
     font-weight: bold;
-    color: $main-content-text-color;
+    color: theme.$main-content-text-color;
     //background-color: #efefef;
 }
 
 table, tr, th, td {
-    color: $main-content-text-color;
+    color: theme.$main-content-text-color;
     //font-size: $table-content-font-size;
 
-    font-family: $main-content-font;
+    font-family: theme.$main-content-font;
 }
 
 table {
