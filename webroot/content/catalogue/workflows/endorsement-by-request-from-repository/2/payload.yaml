@@ -1,0 +1,24 @@
+id:
+  value: "urn:uuid:0370c0fb-bb78-4a9b-87f5-bed307a509dd"
+origin:
+  lookup: "repository"
+target:
+  lookup: "pci"
+object:
+  lookup: "preprint"
+actor:
+  value:
+    id: "mailto:josiah.carberry@example.com"
+    name: "Josiah Carberry"
+    type: "Person"
+  requirement: REQUIRED
+  description: |
+    It describes the party responsible for this request. In this example, it is the author of the preprint who is identified by their email (in URI form) so that the endorsement service can contact them out of band of the COAR Notify protocol. It:
+    - MUST have an `id` which MUST be a URI - e.g. *mailto:josiah.carberry@example.com*
+    - MUST have a `name`
+    - MUST have a `type` which MUST be one of: *Application*, *Group*, *Organization*, *Person* or *Service* from [Activity Streams 2.0](https://www.w3.org/TR/activitystreams-vocabulary/#actor-types).
+inReplyTo:
+  requirement: OPTIONAL
+  value: "urn:uuid:0370c0fb-bb78-4a9b-87f5-bed307a509dd"
+  description: |
+    It MUST be specified if this is a response to a previous *TentativeReject* notification (indicating that this is a **re-submission**). If used, it MUST contain the URI which identifies the previous *TentativeReject* for which this is a response.

@@ -16,6 +16,7 @@ implementations:
   - dash
   - hal
   - nakala
+  - hyrax
 ---
 
 This workflow was originally developed by Harvard University between its publications repository and its data repository, but it can be used by other repositories or systems.
