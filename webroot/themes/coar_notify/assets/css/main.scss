@@ -1,4 +1,4 @@
-@import 'variables';
+@use 'variables' as theme;
 
 html {
   background-color: white;
@@ -12,10 +12,10 @@ body {
 }
 
 body, p, ol, ul, td {
-  font-family: $main-content-font;
-  font-weight: $main-content-font-weight-default;
-  color: $main-content-text-color;
-  font-size: $main-content-font-size;
+  font-family: theme.$main-content-font;
+  font-weight: theme.$main-content-font-weight-default;
+  color: theme.$main-content-text-color;
+  font-size: theme.$main-content-font-size;
 }
 
 pre {
@@ -25,13 +25,13 @@ pre {
 }
 
 code, span.monospace {
-  font-family: $monospace-font;
-  font-weight: $monospace-font-weight-default;
-  color: $code-text-color;
+  font-family: theme.$monospace-font;
+  font-weight: theme.$monospace-font-weight-default;
+  color: theme.$code-text-color;
 }
 
 a, a:visited, a:hover {
-  color: $link-colour;
+  color: theme.$link-colour;
 }
 
 a {
@@ -46,7 +46,7 @@ a:hover {
 
 a.undecorated-link {
   text-decoration: none;
-  color: $main-content-text-color;
+  color: theme.$main-content-text-color;
 }
 
 a.btn-secondary {
@@ -71,23 +71,23 @@ a.external-link:after {
 
 h1 a, h2 a, h3 a, h4 a, h5 a, h6 a, {
   text-decoration: none;
-  color: $header-link-colour;
+  color: theme.$header-link-colour;
 }
 
 h1 a:hover, h2 a:hover, h3 a:hover, h4 a:hover, h5 a:hover, h6 a:hover, {
   text-decoration: underline;
   text-decoration-thickness: 2px;
-  color: $header-link-colour;
+  color: theme.$header-link-colour;
 }
 
 h1 a:visited, h2 a:visited, h3 a:visited, h4 a:visited, h5 a:visited, h6 a:visited, {
-  color: $header-link-colour;
+  color: theme.$header-link-colour;
 }
 
 h1, h2, h3, h4, h5, h6 {
-  font-family: $heading-font;
-  font-weight: $heading-font-weight-default;
-  color: $heading-text-color;
+  font-family: theme.$heading-font;
+  font-weight: theme.$heading-font-weight-default;
+  color: theme.$heading-text-color;
 }
 
 h1 {
@@ -129,7 +129,7 @@ blockquote {
   border-left: 1px solid #cdcdcd;
   border-right: 1px solid #cdcdcd;
   //border: 1px solid #cdcdcd;
-  background-color: $panel-background-colour;
+  background-color: theme.$panel-background-colour;
 }
 
 

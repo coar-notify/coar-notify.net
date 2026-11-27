@@ -1,4 +1,4 @@
-@import 'variables';
+@use 'variables' as theme;
 
 div#site-header {
   border-bottom: 4px solid #666666;
@@ -22,7 +22,7 @@ span#site-title {
 }
 
 span#site-title a {
-  color: $heading-text-color;
+  color: theme.$heading-text-color;
   text-decoration: none;
 }
 
@@ -43,7 +43,7 @@ span#site-title a {
 }
 
 a.site-header-link, a.site-header-link:visited {
-  color: $navbar-link-color;
+  color: theme.$navbar-link-color;
   font-weight: bold;
   text-decoration: underline;
   text-decoration-thickness: 2px;

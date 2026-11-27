@@ -1,12 +1,12 @@
-@import 'variables';
+@use 'variables' as theme;
 
 div.rfc2119-statement {
   font-size: 0.8em;
   text-align: center;
-  //border-top: 0.5px solid $border-colour;
-  //border-bottom: 0.5px solid $border-colour;
-  border: 1px solid $border-colour;
-  background-color: $callout-colour;
+  //border-top: 0.5px solid theme.$border-colour;
+  //border-bottom: 0.5px solid theme.$border-colour;
+  border: 1px solid theme.$border-colour;
+  background-color: theme.$callout-colour;
   padding: 5px;
   margin-bottom: 5px;
 }
@@ -17,10 +17,10 @@ div.status-badge-large {
 }
 
 div.current-version-callout {
-  border: 1px solid #555555;
+  border: 1px solid theme.$border-colour;
   padding: 5px;
   margin-bottom: 5px;
-  background-color: $callout-colour;
+  background-color: theme.$callout-colour;
   //font-size: 0.8em;
   text-align: center;
 }
