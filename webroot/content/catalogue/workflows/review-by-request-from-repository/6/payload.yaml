@@ -1,0 +1,6 @@
+origin:
+  lookup: "review-service"
+target:
+  lookup: "repository"
+actor:
+  lookup: "review-service"

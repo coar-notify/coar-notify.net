@@ -1,0 +1,19 @@
+id:
+  value: "urn:uuid:0370c0fb-bb78-4a9b-87f5-bed307a509dd"
+origin:
+  lookup: "repository"
+target:
+  lookup: "review-service"
+object:
+  lookup: "preprint"
+actor:
+  value:
+    id: "mailto:josiah.carberry@example.com"
+    name: "Josiah Carberry"
+    type: "Person"
+  requirement: REQUIRED
+  description: |
+    It describes the party responsible for this request. It:
+    - MUST have an `id` which MUST be a URI - e.g. https://orcid.org/0000-0002-1825-0097
+    - MUST have a `name`
+    - MUST have a `type` which MUST be one of: *Application*, *Group*, *Organization*, *Person* or *Service* from [Activity Streams 2.0](https://www.w3.org/TR/activitystreams-vocabulary/#actor-types).
