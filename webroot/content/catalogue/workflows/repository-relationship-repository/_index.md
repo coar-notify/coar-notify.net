@@ -2,8 +2,8 @@
 title: "Repository Announces Relationship"
 description: |
   A repository announces a relationship between two resources, one of which is hosted by the repository, the other by the target system (which could be another repository).
-left_node: "a repository"
-right_node: "another repository"
+left_node: "Repository 1"
+right_node: "Repository 2"
 date: 2024-06-20
 type: workflows
 use-cases: [dissemination,linking]
