@@ -1,14 +1,17 @@
 ---
-title: Record Link to Review
-description: The repository records (and optionally displays) the link to the review.
+title: Announce Review
+description: |
+  The review service publishes the review(s) and announces this.
 date: 2021-03-08
 type: workflows
-scope: left_node
+scope: notify
+sender: right_node
+pattern: announce-review
+ignore_pattern_payload: true
 flowchart:
   label: |
-    Record Link
-    to Review
-  flows_to: []
-  terminates: true
+    Announce
+    Review
+  flows_to: ["13"]
+  multiple: true
 ---
-

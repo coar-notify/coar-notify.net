@@ -7,9 +7,9 @@ type: workflows
 scope: right_node
 flowchart:
   label: |
-    Conduct
+    Attempt
     Review
-  flows_to: ["9","11"]
+  flows_to: ["9a","9b"]
   decision: true
 ---
 
